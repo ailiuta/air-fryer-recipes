@@ -1,0 +1,67 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: recipes
+    label: Recipes
+    type: file
+    path: content/recipes.json
+    format: json
+    list: true
+    fields:
+      - name: slug
+        label: Short name (no spaces)
+        type: string
+        required: true
+      - name: title
+        label: Recipe name
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [Mains, Sides, Snacks, Baking, Breakfast, Sweet things]
+      - name: description
+        label: Short introduction
+        type: text
+      - name: image
+        label: Recipe photo
+        type: image
+      - name: emoji
+        label: Fallback symbol (optional)
+        type: string
+      - name: prep
+        label: Prep time
+        type: string
+      - name: time
+        label: Air fryer time in minutes
+        type: number
+      - name: temperature
+        label: Temperature in °C
+        type: number
+      - name: serves
+        label: Serves
+        type: string
+      - name: difficulty
+        label: Effort label
+        type: string
+      - name: ingredients
+        label: Ingredients
+        type: text
+        list: true
+      - name: steps
+        label: Method steps
+        type: text
+        list: true
+      - name: spin
+        label: Your spin on it
+        type: object
+        fields:
+          - name: title
+            label: Spin name
+            type: string
+          - name: description
+            label: What changes?
+            type: text
