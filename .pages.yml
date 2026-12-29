@@ -22,7 +22,7 @@ content:
         label: Category
         type: select
         options:
-          values: [Pig out, Fresh & bright]
+          values: [Pig out, Greens with Benefits]
       - name: description
         label: Short introduction
         type: text
