@@ -139,5 +139,40 @@
     },
     "tagline": "\"big big biiiig fan of this recipe\" - Alex",
     "image": "/uploads/girl-dinner-tortilla-pizza.png"
+  },
+  {
+    "slug": "pomegranate-salmon-couscous",
+    "title": "Pomegranate salmon & couscous",
+    "category": "Healthy-ish",
+    "description": "Sticky honey-lemon salmon with fluffy couscous, sharp pomegranate and fresh greens.",
+    "emoji": "🐟",
+    "prep": "5 min",
+    "time": 10,
+    "temperature": 190,
+    "serves": "2 people or 1 very hungry boy",
+    "difficulty": "Quick and easy",
+    "ingredients": [
+      "2 salmon fillets",
+      "100 g couscous",
+      "120 ml hot vegetable stock",
+      "1 tbsp honey",
+      "½ lemon (zest and juice)",
+      "1 tsp olive oil",
+      "Salt and black pepper",
+      "75 g pomegranate seeds",
+      "A handful of rocket or mixed leaves"
+    ],
+    "steps": [
+      "Put the couscous in a heatproof bowl and pour over the hot stock. Cover and leave for 5 minutes, then fluff with a fork.",
+      "Mix the honey, lemon zest, half the lemon juice, olive oil and a pinch of salt and pepper. Pat the salmon dry, then brush the glaze over the top and sides.",
+      "Air-fry the salmon at 190°C for 8–10 minutes, depending on thickness, until it flakes easily and is cooked through. Rest for 2 minutes.",
+      "Fluff the couscous again and stir through the pomegranate seeds, rocket and the remaining lemon juice. Taste and season.",
+      "Serve the salmon on top of the couscous, spooning over any sticky glaze left behind."
+    ],
+    "spin": {
+      "title": "Little jewel on top",
+      "description": "The pomegranate brings a pop of sweetness and crunch. Add the seeds at the end so they stay bright and juicy."
+    },
+    "image": "/uploads/pomegranate-salmon-couscous.png"
   }
 ]
