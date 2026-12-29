@@ -26,6 +26,9 @@ content:
       - name: description
         label: Short introduction
         type: text
+      - name: sourceUrl
+        label: Recipe inspiration link (optional)
+        type: string
       - name: image
         label: Recipe photo
         type: image
