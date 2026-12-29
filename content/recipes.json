@@ -32,7 +32,8 @@
     "spin": {
       "title": "The crisp potato finish",
       "description": "Start the potatoes at 180°C, then give them a five-minute blast at 200°C. Add fresh herbs after cooking so they stay bright."
-    }
+    },
+    "image": "/uploads/chicken-livers-paprika-potatoes.png"
   },
   {
     "slug": "spicy-chicken-pittas",
@@ -100,7 +101,8 @@
     "spin": {
       "title": "Pan to basket",
       "description": "The asparagus and halloumi both move from the frying pan to the air fryer. Keep the tomatoes fresh for juicy crunch."
-    }
+    },
+    "image": "/uploads/halloumi-asparagus-chilli-jam.png"
   },
   {
     "slug": "girl-dinner-tortilla-pizza",
@@ -214,5 +216,42 @@
       "description": "Quick-pickled carrot does the bright crunchy thing. Add extra cucumber or chilli sauce to make the sandwich yours."
     },
     "image": "/uploads/air-fryer-pork-banh-mi.png"
+  },
+  {
+    "slug": "aubergine-roasted-veg-couscous",
+    "title": "Aubergine & roasted veg couscous",
+    "category": "Healthy-ish",
+    "description": "Smoky air-fryer aubergine, blistered tomatoes and greens over fluffy lemon couscous with salty feta.",
+    "emoji": "🍆",
+    "prep": "5 min",
+    "time": 15,
+    "temperature": 200,
+    "serves": "2 people or 1 very hungry boy",
+    "difficulty": "Easy and colourful",
+    "ingredients": [
+      "1 medium aubergine, cut into thick wedges",
+      "100 g couscous",
+      "120 ml hot vegetable stock",
+      "150 g Tenderstem broccoli",
+      "200 g cherry tomatoes, on the vine if you like",
+      "1 tbsp olive oil",
+      "1 garlic clove, finely grated",
+      "1 tsp smoked paprika",
+      "Salt and black pepper",
+      "75 g feta, crumbled",
+      "½ lemon (zest and juice)",
+      "A small handful of chopped parsley"
+    ],
+    "steps": [
+      "Put the couscous in a heatproof bowl, pour over the hot stock, cover and leave for 5 minutes. Fluff with a fork, then stir through the lemon zest and half the juice.",
+      "Toss the aubergine wedges with the olive oil, garlic, smoked paprika and a good pinch of salt and pepper. Air-fry at 200°C for 8 minutes.",
+      "Add the Tenderstem broccoli and cherry tomatoes to the basket. Cook for another 7–8 minutes, turning the vegetables once, until the aubergine is soft and golden and the tomatoes have blistered.",
+      "Pile the roasted vegetables over the couscous. Finish with crumbled feta, parsley and the remaining lemon juice."
+    ],
+    "spin": {
+      "title": "Veg doing the most",
+      "description": "The air fryer gets the aubergine golden and the tomatoes jammy while the couscous quietly sorts itself out."
+    },
+    "image": "/uploads/aubergine-roasted-veg-couscous.png"
   }
 ]
