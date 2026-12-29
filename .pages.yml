@@ -22,7 +22,7 @@ content:
         label: Category
         type: select
         options:
-          values: [Mains, Sides, Snacks, Baking, Breakfast, Sweet things]
+          values: [Pig out, Fresh & bright]
       - name: description
         label: Short introduction
         type: text
