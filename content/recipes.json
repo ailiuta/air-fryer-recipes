@@ -174,5 +174,45 @@
       "description": "The pomegranate brings a pop of sweetness and crunch. Add the seeds at the end so they stay bright and juicy."
     },
     "image": "/uploads/pomegranate-salmon-couscous.png"
+  },
+  {
+    "slug": "air-fryer-pork-banh-mi",
+    "title": "Air-fryer pork bánh mì",
+    "category": "Pig out",
+    "description": "Sticky pork, crunchy quick-pickle carrot and cool cucumber tucked into warm crusty baguettes.",
+    "emoji": "🥖",
+    "prep": "10 min",
+    "time": 12,
+    "temperature": 190,
+    "serves": "2 people or 1 very hungry boy",
+    "difficulty": "Easy assembly",
+    "ingredients": [
+      "250 g pork tenderloin, cut into thin strips",
+      "1 tbsp soy sauce",
+      "1 tsp fish sauce",
+      "1 tbsp honey",
+      "1 garlic clove, finely grated",
+      "½ tsp Chinese five-spice",
+      "1 small carrot, cut into matchsticks or grated",
+      "1 tbsp rice vinegar",
+      "A pinch of sugar and salt",
+      "½ cucumber, cut into thin strips",
+      "2 small crusty baguettes",
+      "2 tbsp mayonnaise or pâté",
+      "A few coriander leaves (optional)",
+      "Sriracha or chilli sauce, to serve (optional)"
+    ],
+    "steps": [
+      "Toss the carrot with the rice vinegar, sugar and a pinch of salt. Leave it to pickle while you cook the pork.",
+      "Mix the soy sauce, fish sauce, honey, garlic and five-spice. Coat the pork strips in the mixture.",
+      "Spread the pork in a single layer in the air fryer. Cook at 190°C for 8–10 minutes, shaking halfway, until browned and cooked through. Check the thickest pieces reach 70°C for 2 minutes.",
+      "Warm the baguettes in the air fryer at 180°C for 1–2 minutes, then split them open. Spread with mayonnaise or pâté.",
+      "Pile in the sticky pork, pickled carrot and cucumber. Add coriander and chilli sauce if you like, then get stuck in."
+    ],
+    "spin": {
+      "title": "Crunch, pickle, repeat",
+      "description": "Quick-pickled carrot does the bright crunchy thing. Add extra cucumber or chilli sauce to make the sandwich yours."
+    },
+    "image": "/uploads/air-fryer-pork-banh-mi.png"
   }
 ]
