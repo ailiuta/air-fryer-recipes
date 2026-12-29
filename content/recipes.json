@@ -104,5 +104,39 @@
       "description": "The asparagus and halloumi both move from the frying pan to the air fryer. Keep the tomatoes fresh for juicy crunch."
     },
     "sourceUrl": "https://www.waitrose.com/ecom/recipe/halloumi-salad-with-chilli-jam"
+  },
+  {
+    "slug": "girl-dinner-tortilla-pizza",
+    "title": "Girl dinner tortilla pizza",
+    "category": "Pig out",
+    "description": "A crispy tortilla piled with sausage, bubbly egg and cheese, finished with fresh leaves and your favourite sauce.",
+    "emoji": "🍕",
+    "prep": "5 min",
+    "time": 23,
+    "temperature": 200,
+    "serves": "1–2",
+    "difficulty": "Easy and customisable",
+    "ingredients": [
+      "2 tortillas (I always make two!)",
+      "Chorizo or any other sausage you like, sliced",
+      "Spring onions, sliced",
+      "1 egg per tortilla",
+      "Grated cheese",
+      "Optional toppings such as peppers or spinach",
+      "A handful of fresh leaves to serve (I like rocket)",
+      "Ketchup or spicy sauce, to serve"
+    ],
+    "steps": [
+      "Air-fry the tortillas at 180°C for 5 minutes, until they are a little firm.",
+      "Add the chorizo or sausage and spring onions. Air-fry for another 5 minutes at 180°C.",
+      "Beat one egg per tortilla and pour it over the toppings. Add cheese and any other toppings you fancy. Let the egg cover the tortilla edges, unless you like the slightly burned sides — which I do!",
+      "Air-fry at 180°C for about 10 minutes, until the egg is set and bubbly.",
+      "For extra crunch, finish with up to 3 minutes at 200°C on the air fryer’s Max Crisp setting.",
+      "Top with fresh leaves and ketchup or spicy sauce. Swap the toppings and sauce around however you like."
+    ],
+    "spin": {
+      "title": "Your tortilla, your rules",
+      "description": "Use chorizo or any sausage you like, add peppers or spinach, then finish with rocket and ketchup or spicy sauce. The toppings are all easy to swap."
+    }
   }
 ]
