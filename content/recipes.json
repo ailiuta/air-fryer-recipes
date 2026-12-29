@@ -32,8 +32,7 @@
     "spin": {
       "title": "The crisp potato finish",
       "description": "Start the potatoes at 180°C, then give them a five-minute blast at 200°C. Add fresh herbs after cooking so they stay bright."
-    },
-    "sourceUrl": "https://www.waitrose.com/ecom/recipe/pan-fried-chicken-livers-with-warm-potato-salad"
+    }
   },
   {
     "slug": "spicy-chicken-pittas",
@@ -68,8 +67,7 @@
     "spin": {
       "title": "Pick your own heat",
       "description": "Swap the specialty paste for any general spicy sauce you like, from smoky chilli to a garlicky hot sauce."
-    },
-    "sourceUrl": "https://www.waitrose.com/ecom/recipe/pilpelchuma-chicken-thighs-soured-cream-pickles"
+    }
   },
   {
     "slug": "halloumi-asparagus-chilli-jam",
@@ -102,8 +100,7 @@
     "spin": {
       "title": "Pan to basket",
       "description": "The asparagus and halloumi both move from the frying pan to the air fryer. Keep the tomatoes fresh for juicy crunch."
-    },
-    "sourceUrl": "https://www.waitrose.com/ecom/recipe/halloumi-salad-with-chilli-jam"
+    }
   },
   {
     "slug": "girl-dinner-tortilla-pizza",
@@ -137,6 +134,7 @@
     "spin": {
       "title": "Your tortilla, your rules",
       "description": "Use chorizo or any sausage you like, add peppers or spinach, then finish with rocket and ketchup or spicy sauce. The toppings are all easy to swap."
-    }
+    },
+    "tagline": "\"big big biiiig fan of this recipe\" - Alex"
   }
 ]
