@@ -68,7 +68,8 @@
     "spin": {
       "title": "Pick your own heat",
       "description": "Swap the specialty paste for any general spicy sauce you like, from smoky chilli to a garlicky hot sauce."
-    }
+    },
+    "image": "/uploads/spicy-chicken-pittas.jpg"
   },
   {
     "slug": "halloumi-asparagus-chilli-jam",
